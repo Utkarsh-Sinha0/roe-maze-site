@@ -1,1 +1,8 @@
-{"code": "tds-b25ad8a5a8", "orders": 14, "revenue": 2881, "top_item": "lassi"}
+{
+  "code": "tds-b25ad8a5a8",
+  "orders": 14,
+  "revenue": 2881,
+  "top_item": "lassi",
+  "version": 2,
+  "currency": "INR"
+}
